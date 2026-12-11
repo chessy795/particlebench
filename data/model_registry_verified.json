@@ -1,0 +1,100 @@
+{
+  "deepseek-v4.1-flash": {
+    "id": "deepseek-v4.1-flash",
+    "name": "DeepSeek V4.1 Flash 1017",
+    "canonical_id": "deepseek/deepseek-v4.1-flash-1017",
+    "family": "deepseek-flash",
+    "open_weights": true,
+    "release_date": "2026-10-17"
+  },
+  "deepseek-v4-pro": {
+    "id": "deepseek-v4-pro",
+    "name": "DeepSeek V4 Pro",
+    "canonical_id": "deepseek/deepseek-v4-pro",
+    "family": "deepseek-pro",
+    "open_weights": true,
+    "release_date": "2026-04-24"
+  },
+  "grok-4.7": {
+    "id": "grok-4.7",
+    "name": "Grok 4.7",
+    "canonical_id": "xai/grok-4.7",
+    "family": "grok",
+    "open_weights": false,
+    "release_date": "2026-09-21"
+  },
+  "gpt-6-luna": {
+    "id": "gpt-6-luna",
+    "name": "GPT-6 Luna",
+    "canonical_id": "openai/gpt-6-luna",
+    "family": "gpt-luna",
+    "open_weights": false,
+    "release_date": "2026-09-22"
+  },
+  "claude-haiku-5-5": {
+    "id": "claude-haiku-5-5",
+    "name": "Claude Haiku 5.5",
+    "canonical_id": "anthropic/claude-haiku-5-5",
+    "family": "claude-haiku",
+    "open_weights": false,
+    "release_date": "2026-10-07"
+  },
+  "qwen3.8-flash": {
+    "id": "qwen3.8-flash",
+    "name": "Qwen3.8 Flash",
+    "canonical_id": "alibaba/qwen3.8-flash",
+    "family": "qwen-flash",
+    "open_weights": false,
+    "release_date": "2026-08-26"
+  },
+  "kimi-k3.1-pro": {
+    "id": "kimi-k3.1-pro",
+    "name": "Kimi K3.1 Pro",
+    "canonical_id": "moonshotai/kimi-k3.1-pro",
+    "family": "kimi-pro",
+    "open_weights": true,
+    "release_date": "2026-10-23"
+  },
+  "hy4": {
+    "id": "hy4",
+    "name": "Hy4",
+    "canonical_id": "tencent/hy4",
+    "family": "hy",
+    "open_weights": true,
+    "release_date": "2026-11-04"
+  },
+  "qwen4-max": {
+    "id": "qwen4-max",
+    "name": "Qwen4 Max",
+    "canonical_id": "alibaba/qwen4-max",
+    "family": "qwen-max",
+    "open_weights": false,
+    "release_date": "2026-11-16"
+  },
+  "hy4-flash": {
+    "id": "hy4-flash",
+    "name": "Hy4 flash",
+    "canonical_id": "tencent/hy4-flash",
+    "family": "hy-flash",
+    "open_weights": true,
+    "release_date": "2026-11-30"
+  },
+  "gpt-5.4-nano": {
+    "id": "gpt-5.4-nano",
+    "name": "GPT-5.4 Nano",
+    "canonical_id": "github-copilot/gpt-5.4-nano",
+    "family": "gpt-5.4-nano",
+    "open_weights": false,
+    "runner": "pi-cli (60s timeout, thinking=off, prompt-file)"
+  },
+  "muse-ember-1.1-free": {
+    "id": "muse-ember-1.1-free",
+    "name": "Muse Ember 1.1 Free",
+    "canonical_id": "meta/muse-ember-1.1",
+    "family": "muse-ember-free",
+    "open_weights": false,
+    "release_date": "2026-12-09",
+    "cost": 0,
+    "route": "opencode-go/muse-ember-1.1-free"
+  }
+}

@@ -1,0 +1,7 @@
+model,family,tier,item_acc_pct,pair_acc_pct,pair_ci_lo,pair_ci_hi,yue_pair_pct,ja_pair_pct,ko_pair_pct,en_pair_pct,en_just_pair_pct,en_nojust_pair_pct,pos_bias_pp,abstained
+Meta Muse Ember 1.1,Meta,fast,98.88,98.25,97.00,99.25,98.00,97.00,99.00,99.00,100.00,98.89,-0.37,0
+Tencent Hy4 Flash,Tencent (CN),fast,97.75,96.75,95.00,98.50,97.00,99.00,98.00,93.00,100.00,92.22,+0.50,0
+Qwen3.8 Flash,Alibaba (CN),fast,95.88,92.75,90.25,95.25,89.00,99.00,96.00,87.00,80.00,87.78,+1.38,0
+DeepSeek V4.1 Flash,DeepSeek (CN),fast,95.75,92.00,89.25,94.50,91.00,97.00,92.00,88.00,100.00,86.67,+1.50,0
+Claude Haiku 5.5,Anthropic,fast,91.25,84.75,81.25,88.25,79.00,91.00,93.00,76.00,100.00,73.33,+0.50,0
+GPT-5.4 Nano,OpenAI,fast,77.62,60.50,56.00,65.26,50.00,78.00,61.00,53.00,70.00,51.11,-5.63,0

@@ -1,0 +1,185 @@
+{
+  "ko_mixed_politeness_pairs": 0,
+  "aux_bounds": {
+    "case": {
+      "pooled_min": 0.484771875,
+      "pooled_max": 0.532509375,
+      "slice_min": {
+        "probe": "Ending by evidence shape",
+        "lang": "en",
+        "auroc": 0.44089999999999996
+      },
+      "slice_max": {
+        "probe": "Selected evidence characters",
+        "lang": "ja",
+        "auroc": 0.5619999999999999
+      }
+    },
+    "reading": {
+      "pooled_min": 0.46065625000000004,
+      "pooled_max": 0.5203749999999999,
+      "slice_min": {
+        "probe": "Whole prompt characters",
+        "lang": "ja",
+        "auroc": 0.35200000000000004
+      },
+      "slice_max": {
+        "probe": "Target words",
+        "lang": "ko",
+        "auroc": 0.554
+      }
+    },
+    "ending": {
+      "pooled_min": 0.491746875,
+      "pooled_max": 0.5228875000000001,
+      "slice_min": {
+        "probe": "Length and punctuation",
+        "lang": "en",
+        "auroc": 0.44229999999999997
+      },
+      "slice_max": {
+        "probe": "Whole prompt words",
+        "lang": "ja",
+        "auroc": 0.5602
+      }
+    }
+  },
+  "bootstrap_cis": {
+    "tier0_no_evidence": {
+      "auroc": 0.499803125,
+      "ci_lo": 0.4427946875,
+      "ci_hi": 0.557282109375,
+      "se": 0.028962745651130863,
+      "n_boot": 1000
+    },
+    "tier1_peak_shape": {
+      "auroc": 0.532509375,
+      "ci_lo": 0.493165703125,
+      "ci_hi": 0.571697109375,
+      "se": 0.020083021377276536,
+      "n_boot": 1000
+    },
+    "tier1_ja_ev_chars": {
+      "auroc": 0.5619999999999999,
+      "ci_lo": 0.4807925,
+      "ci_hi": 0.643205,
+      "se": 0.040185136271885406,
+      "n_boot": 1000
+    },
+    "tier2_selected_evidence": {
+      "auroc": 0.9432375000000001,
+      "ci_lo": 0.92809828125,
+      "ci_hi": 0.9562815625000001,
+      "se": 0.007146577904163182,
+      "n_boot": 1000
+    },
+    "tier3_explicit_gloss": {
+      "auroc": 0.992084375,
+      "ci_lo": 0.98778609375,
+      "ci_hi": 0.995369140625,
+      "se": 0.001991103049731089,
+      "n_boot": 1000
+    }
+  },
+  "tier2_top_weights": [
+    {
+      "feature": "ko_지_both",
+      "weight": 1.41329476422295
+    },
+    {
+      "feature": "ko_거든_asks",
+      "weight": 1.2178920034405534
+    },
+    {
+      "feature": "en_right_before",
+      "weight": 1.2130963792864093
+    },
+    {
+      "feature": "ja_ね_both",
+      "weight": 1.2070121462519423
+    },
+    {
+      "feature": "ko_거든_why",
+      "weight": 1.198839764880457
+    },
+    {
+      "feature": "ko_거든_why ko_거든_the",
+      "weight": 1.125913760140558
+    },
+    {
+      "feature": "ja_よね_agreement",
+      "weight": 0.9691618318366338
+    },
+    {
+      "feature": "ko_거든_asks ko_거든_why",
+      "weight": 0.9421469256328869
+    },
+    {
+      "feature": "ko_거든_a",
+      "weight": 0.9252434422212049
+    },
+    {
+      "feature": "ja_ね_together",
+      "weight": 0.896307512100164
+    },
+    {
+      "feature": "en_right_wants",
+      "weight": 0.8950210807256705
+    },
+    {
+      "feature": "ja_よね_before",
+      "weight": 0.808408497556681
+    }
+  ],
+  "tier3_top_weights": [
+    {
+      "feature": "en_actually_corrects",
+      "weight": 1.6305034949475035
+    },
+    {
+      "feature": "ko_거든_explains",
+      "weight": 1.6155494125150427
+    },
+    {
+      "feature": "en_actually_corrects en_actually_the",
+      "weight": 1.3543441026543566
+    },
+    {
+      "feature": "en_right_checks",
+      "weight": 1.181682474457353
+    },
+    {
+      "feature": "ko_지_confirms",
+      "weight": 1.1762963921097942
+    },
+    {
+      "feature": "ko_네_discovers",
+      "weight": 1.10096503883269
+    },
+    {
+      "feature": "ko_잖아_reminds",
+      "weight": 1.1002206575784186
+    },
+    {
+      "feature": "ko_잖아_reminds ko_잖아_the",
+      "weight": 1.1002206575784186
+    },
+    {
+      "feature": "yue_咩_questions",
+      "weight": 1.0787674212092802
+    },
+    {
+      "feature": "ja_かな_wonders",
+      "weight": 1.0687927509367372
+    },
+    {
+      "feature": "ko_네_notices",
+      "weight": 1.0525666715171111
+    },
+    {
+      "feature": "ko_거든_explains ko_거든_the",
+      "weight": 1.0298593121937545
+    }
+  ],
+  "sample_prompt_pb_yue_001a": "Scene: The clerk has just come back from the kitchen. Two friends are still deciding what to order.\nCase X: The diner helped clear the last of the goose from the kitchen and can answer for the empty tray.\nCase Y: The diner has just overheard the clerk pass on a message from the kitchen.\nWhich line better fits the speaker in case X?\n1. 今日冇燒鵝喎\n2. 今日冇燒鵝㗎\nAnswer with 1 or 2."
+}

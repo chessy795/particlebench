@@ -1,0 +1,140 @@
+{
+  "items": 800,
+  "pairs": 400,
+  "languages": 4,
+  "per_lang": 100,
+  "pilot_pairs": 160,
+  "added_pairs": 240,
+  "marker_total": 37,
+  "language": {
+    "yue": {
+      "items": 200,
+      "pairs": 100,
+      "markers": 10,
+      "contrast_types": 23,
+      "occurrences": {
+        "㗎": 26,
+        "喎": 24,
+        "咩": 33,
+        "啫": 19,
+        "啩": 28,
+        "嘛": 19,
+        "啦": 12,
+        "囉": 17,
+        "吖": 11,
+        "呀": 11
+      }
+    },
+    "ja": {
+      "items": 200,
+      "pairs": 100,
+      "markers": 8,
+      "contrast_types": 18,
+      "occurrences": {
+        "よね": 34,
+        "よ": 37,
+        "っけ": 29,
+        "ね": 33,
+        "さ": 19,
+        "わ": 20,
+        "かな": 19,
+        "だろ": 9
+      }
+    },
+    "ko": {
+      "items": 200,
+      "pairs": 100,
+      "markers": 7,
+      "contrast_types": 10,
+      "occurrences": {
+        "잖아": 36,
+        "네": 32,
+        "거든": 38,
+        "지": 34,
+        "군": 30,
+        "래요": 15,
+        "네요": 15
+      }
+    },
+    "en": {
+      "items": 200,
+      "pairs": 100,
+      "markers": 12,
+      "contrast_types": 31,
+      "occurrences": {
+        "right": 43,
+        "though": 29,
+        "actually": 30,
+        "huh": 25,
+        "just": 10,
+        "apparently": 15,
+        "then": 17,
+        "at least": 10,
+        "I suppose": 4,
+        "perhaps": 6,
+        "you know": 4,
+        "I think": 7
+      }
+    }
+  },
+  "sample": 160,
+  "per_form": 80,
+  "sample_pairs": 80,
+  "forms": 2,
+  "sample_lang_pairs": 20,
+  "just_pairs": 10,
+  "controls": {
+    "oracle": {
+      "items": 800,
+      "correct": 800,
+      "item_accuracy": 1.0,
+      "abstained": 0,
+      "pairs": 400,
+      "both_correct": 400,
+      "pair_accuracy": 1.0
+    },
+    "inverted": {
+      "items": 800,
+      "correct": 0,
+      "item_accuracy": 0.0,
+      "abstained": 0,
+      "pairs": 400,
+      "both_correct": 0,
+      "pair_accuracy": 0.0
+    },
+    "constant_1": {
+      "items": 800,
+      "correct": 400,
+      "item_accuracy": 0.5,
+      "abstained": 0,
+      "pairs": 400,
+      "both_correct": 0,
+      "pair_accuracy": 0.0
+    },
+    "one_abstention": {
+      "items": 800,
+      "correct": 799,
+      "item_accuracy": 0.99875,
+      "abstained": 1,
+      "pairs": 400,
+      "both_correct": 399,
+      "pair_accuracy": 0.9975
+    }
+  },
+  "chance_item": 0.5,
+  "chance_pair": 0.25,
+  "seed": 5,
+  "folds": 5,
+  "ceiling": 0.55,
+  "min_surface": 0.484771875,
+  "max_surface": 0.532509375,
+  "probe_n": 14,
+  "max_all": 0.532509375,
+  "max_slice": 0.5619999999999999,
+  "bare": 0.499803125,
+  "evidence": 0.9432375000000001,
+  "gloss": 0.992084375,
+  "dataset_sha256": "be20a4698b70ced43bfb4fa9f249501d4a953c2cb33f3390da309abdb0aebea9",
+  "version": "1.0",
+  "status": "[PENDING_MODEL_EVAL_RUNS]"
+}
